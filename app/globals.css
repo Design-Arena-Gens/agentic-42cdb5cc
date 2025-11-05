@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(108, 92, 231, 0.3), transparent 55%),
+    radial-gradient(circle at 80% 10%, rgba(101, 117, 255, 0.35), transparent 60%),
+    linear-gradient(180deg, #0f172a 0%, #111827 60%, #020617 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  backdrop-filter: blur(18px);
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-brand-500 px-4 py-2 text-sm font-semibold tracking-wide text-white shadow-lg transition duration-200 hover:bg-brand-600 focus:outline-none focus-visible:shadow-focus;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-md border border-white/20 px-4 py-2 text-sm font-semibold tracking-wide text-white/90 transition duration-200 hover:border-white/40 hover:text-white;
+}
+
+.grid-card {
+  @apply glass rounded-3xl p-6 shadow-2xl shadow-black/40 transition hover:-translate-y-1 hover:shadow-black/60;
+}

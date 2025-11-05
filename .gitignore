@@ -915,3 +915,14 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# ---- Project overrides ----
+!lib/
+!lib/**
+!package.json
+!package-lock.json
+!tsconfig.json
+!.eslintrc.json
+!public/
+!public/uploads/
+!public/uploads/**
